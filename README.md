@@ -1,36 +1,19 @@
-# PROJECT-5: Sundown
-Portfolio Website from Awwwards
+# Sundown Studio website clone in HTML, CSS and JavaScript
 
-## Description
+A rebuild of the [Sundown Studio](https://www.sundown-studio.com) website, to find out how sites like that feel so smooth.
 
-The Sundown Studio portfolio website is a showcase of unique experiences and environments created by a multi-disciplinary design team. The website incorporates modern design elements and interactive features to engage visitors.
+## What I practised
 
-## Key Features
+- **Smooth scrolling** with [Locomotive Scroll](https://github.com/locomotivemtl/locomotive-scroll)
+- **Pictures that follow the mouse** when you point at a project
+- **A slider** with [Swiper](https://swiperjs.com)
+- **A full-screen menu** and a short loading screen
+- **Layouts for phones** with media queries
 
-- **Navigation and Hero Section:** The navigation bar includes links to different sections like Work, Studio, and Contact. The hero section features a striking tagline "SPACES THAT INSPIRE" and introduces Sundown Studio as a studio focused on creating unique experiences and environments.
-- **Interactive Elements and Section Transitions:** Interactive elements like a dot that follows the mouse enhance the user experience. Smooth transitions between sections make navigation seamless and enjoyable.
-- **Project Showcase and About Me:** The portfolio showcases various projects with videos, images, and descriptions, highlighting the studio's capabilities. An "About Me" section introduces the team behind Sundown Studio, their design philosophy, and their passion for collaboration and creativity.
-- **Subscription Call-to-Action and Footer:** The website encourages visitors to subscribe to the developer's content on YouTube, fostering engagement and community building. The footer includes copyright information, location details, and links to social media profiles for further interaction.
+Open `index.html` in a browser. There is nothing to install.
 
+The design belongs to Sundown Studio. This is a learning exercise and not a real company page. Icons by [Remix Icon](https://remixicon.com).
 
-## Technologies Used
-- **HTML5:** Markup language for structuring the content.
-- **CSS3:** Styling language for layout and presentation.
-- **JavaScript:** Used for interactive elements, animations, and functionality.
-- **External Libraries:** Utilizes Locomotive Scroll for smooth scrolling and Swiper JS for interactive slideshows.
+---
 
-## Responsive Design
-The website is designed to be responsive, ensuring a seamless and enjoyable user experience across various devices. Media queries are employed to adjust styles for small screens.
-
-## How to Use
-1. Clone the repository.
-2. Open the `index.html` file in a web browser to explore the website.
-
-## Credits
-- **Original Website:** [https://www.sundown-studio.com/](https://www.sundown-studio.com/)
-- **Locomotive Scroll:** [https://github.com/locomotivemtl/locomotive-scroll](https://github.com/locomotivemtl/locomotive-scroll)
-- **Swiper JS:** [https://swiperjs.com/](https://swiperjs.com/)
-- **Remixicon:** [https://remixicon.com/](https://remixicon.com/)
-
-
-
+By [Yash Oza](https://yash-oza.vercel.app), data science student in Ahmedabad. More: [projects](https://yash-oza.vercel.app/projects/) · [GitHub](https://github.com/YashDhirajOza)
